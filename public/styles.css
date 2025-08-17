@@ -1,0 +1,114 @@
+/* Custom styles to complement Tailwind CSS */
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+/* Input and form styling for dark mode */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #374151;
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Table styling for dark mode */
+.dark table {
+  border-color: #4b5563;
+}
+
+.dark th,
+.dark td {
+  border-color: #4b5563;
+}
+
+.dark thead th {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.dark tbody tr:hover {
+  background-color: #374151;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 2px solid #d1d5db;
+}
+
+th,
+td {
+  border: 1px solid #d1d5db;
+  border-right: 1px solid #d1d5db;
+  border-bottom: 1px solid #d1d5db;
+}
+
+th:last-child,
+td:last-child {
+  border-right: 2px solid #d1d5db;
+}
+
+tr:last-child td {
+  border-bottom: 2px solid #d1d5db;
+}
+
+thead th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #f9fafb;
+}
+
+input,
+select {
+  transition: all 0.2s ease-in-out;
+}
+
+input:focus,
+select:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+button {
+  transition: all 0.2s ease-in-out;
+}
+
+#alert-container div {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Ensure tables are scrollable on small screens */
+@media (max-width: 640px) {
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  table {
+    min-width: 1200px;
+  }
+}
